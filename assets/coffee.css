@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    font-size: 14px;
+    color: #312a26;
+}
+
+h1, h2, h3, h4 {
+    margin: 0;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+}
+
+p {
+    margin: 0;
+}
+
+.container {
+    width: 85%;
+    margin: 0 auto;
+}
+
+.clear  { clear: both; }
+.left   { float: left; }
+.right  { float: right; }
+.tan    { color: #c7a17a; }
+
+.bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    z-index: 1;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 16px;
+    background-color: #312a26;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.btn2 {
+    background-color: rgba(210, 210, 210, 0.85);
+    color: #312a26;
+}
+
+header {
+    padding: 10px 0;
+}
+
+.logo {
+    float: left;
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #96746b;
+    text-decoration: none;
+}
+
+header ul {
+    float: right;
+    margin: 8px 0 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+header li a {
+    font-size: 15px;
+    font-weight: bold;
+    color: #312a26;
+    text-decoration: none;
+}
+
+.hero {
+    position: relative;
+    height: 600px;
+    background-color: #19100f;
+    overflow: hidden;
+}
+
+.hero .text {
+    position: absolute;
+    left: 7.5%;
+    top: 230px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #96746b;
+    margin-bottom: 6px;
+}
+
+.hero p {
+    font-size: 15px;
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.top-cards,
+.articles {
+    margin-top: 50px;
+}
+
+.card {
+    position: relative;
+    width: 48.5%;
+    height: 360px;
+    margin-bottom: 28px;
+    background-color: #19100f;
+    box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.card div {
+    position: absolute;
+    left: 45px;
+    top: 120px;
+    width: 45%;
+    z-index: 2;
+}
+
+.card h3 {
+    font-size: 26px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 2px 2px 4px #312a26;
+    margin-bottom: 8px;
+}
+
+.card a {
+    font-family: 'Oswald', sans-serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: underline;
+    color: #fff;
+    text-shadow: 1px 1px 3px #312a26;
+}
+
+.title {
+    text-align: center;
+    margin-top: 55px;
+    margin-bottom: 22px;
+}
+
+.small {
+    font-size: 13px;
+    font-style: italic;
+    color: #c7a17a;
+    margin-bottom: 4px;
+}
+
+.title h2 {
+    display: inline-block;
+    padding: 0 10px 6px 10px;
+    border-bottom: 2px solid #c7a17a;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.product {
+    float: left;
+    width: 24%;
+    margin-right: 1.33%;
+    margin-bottom: 12px;
+}
+
+.product.last {
+    margin-right: 0;
+}
+
+.product img {
+    display: block;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.product h4 {
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.rating,
+.price {
+    font-size: 14px;
+}
+
+.discount {
+    position: relative;
+    height: 265px;
+    margin-top: 50px;
+    padding-top: 82px;
+    text-align: center;
+    background-color: #19100f;
+    overflow: hidden;
+}
+
+.discount-text {
+    position: relative;
+    z-index: 2;
+}
+
+.discount .small {
+    color: #fff;
+}
+
+.discount h2 {
+    font-size: 28px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 2px 2px 4px #19100f;
+    margin-bottom: 12px;
+}
+
+.box {
+    width: 49%;
+    height: 575px;
+    padding: 22px 24px;
+    background-color: #f2f2f2;
+    border-radius: 6px;
+}
+
+.label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.field {
+    display: block;
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 14px;
+    border: none;
+    background-color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 13px;
+    color: #312a26;
+}
+
+textarea.field {
+    height: 140px;
+}
+
+.heading {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.time {
+    text-align: center;
+}
+
+.time label,
+.agree label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pay-title {
+    text-align: center;
+    font-size: 18px;
+    text-transform: uppercase;
+    margin-top: 12px;
+}
+
+.cards {
+    text-align: center;
+}
+
+.cards img {
+    height: 22px;
+}
+
+.agree {
+    margin-bottom: 8px;
+}
+
+.send {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: none;
+    background-color: #c7a17a;
+    color: #19100f;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footer-top {
+    position: relative;
+    margin-top: 50px;
+    padding: 28px 0;
+    background-color: #19100f;
+    overflow: hidden;
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+}
+
+.col {
+    float: left;
+    width: 25%;
+    padding-right: 20px;
+}
+
+.col h4 {
+    font-size: 17px;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.col p {
+    font-size: 14px;
+    color: #c7a17a;
+    margin-bottom: 6px;
+}
+
+.col table {
+    width: 100%;
+}
+
+.col th {
+    color: #ffffff;
+    text-align: left;
+}
+
+.col td {
+    color: #ffffff;
+    padding: 2px 0;
+}
+
+.col .item-name {
+    color: #ffffff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px #19100f;
+    margin-bottom: 0;
+}
+
+.news {
+    margin-top: 20px;
+}
+
+.search-box {
+    float: left;
+    width: 60%;
+    padding: 9px;
+    border: none;
+    background-color: #ffffff;
+}
+
+.search-btn {
+    float: left;
+    padding: 9px 12px;
+    border: none;
+    background-color: #c7a17a;
+    color: #19100f;
+    font-family: 'Raleway', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footer-bottom {
+    padding: 14px 0;
+    background-color: #19100f;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #ffffff;
+}
+
+.footer-logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.part {
+    float: left;
+    width: 33.33%;
+    text-align: center;
+}
+
+.part a {
+    display: inline-block;
+}
+
+.part img {
+    width: 22px;
+    height: 22px;
+    margin: 0 3px;
+}
+
+.part-left {
+    float: left;
+    width: 33.33%;
+    text-align: left;
+}
+
+.part-right {
+    float: left;
+    width: 33.33%;
+    text-align: right;
+}
